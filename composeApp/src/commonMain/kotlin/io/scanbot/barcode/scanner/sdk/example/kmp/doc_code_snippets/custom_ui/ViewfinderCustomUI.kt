@@ -35,7 +35,7 @@ fun CustomUiViewfinderOff() {
         // The viewfinder is on by default. The parameter doesn't accept null, so set enabled to false.
         finderConfiguration = FinderViewConfiguration(enabled = false),
         onBarcodesDetected = { barcodes ->
-            // Handle the barcodes
+            // Handle detected barcodes
         })
     // @EndTag("Turn off the viewfinder")
 }
@@ -52,7 +52,7 @@ fun CustomUiViewfinderShape() {
             insets = EdgeInsets(top = 40.0, left = 40.0, bottom = 40.0, right = 40.0),
         ),
         onBarcodesDetected = { barcodes ->
-            // Handle the barcodes
+            // Handle detected barcodes
         })
     // @EndTag("Change the viewfinder shape and insets")
 }
@@ -70,7 +70,7 @@ fun CustomUiViewfinderColors() {
             backgroundColor = ScanbotColor("#1A237E99"),
         ),
         onBarcodesDetected = { barcodes ->
-            // Handle the barcodes
+            // Handle detected barcodes
         })
     // @EndTag("Change the viewfinder colors")
 }
@@ -101,7 +101,7 @@ fun CustomUiViewfinderForBarcodeType() {
             scannerConfiguration = scannerConfiguration,
             finderConfiguration = finderConfiguration,
             onBarcodesDetected = { barcodes ->
-                // Handle the barcodes
+                // Handle detected barcodes
             })
         Button(onClick = { twoD = !twoD }, modifier = Modifier.padding(16.dp)) {
             Text(if (twoD) "Scan 1D barcodes" else "Scan 2D codes")

@@ -54,7 +54,7 @@ fun CustomUiButtonsBelowPreview() {
             flashEnabled = flashEnabled,
             detectionEnabled = detectionEnabled,
             onBarcodesDetected = { barcodes ->
-                // Handle the barcodes
+                // Handle detected barcodes
             })
         Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Button(onClick = { flashEnabled = !flashEnabled }) {
@@ -103,7 +103,7 @@ fun CustomUiZoomButton() {
             // 0 selects minZoom and 1 selects maxZoom of the range.
             cameraZoomFactor = if (zoomedIn) 1.0f else 0.0f,
             onBarcodesDetected = { barcodes ->
-                // Handle the barcodes
+                // Handle detected barcodes
             })
         Button(onClick = { zoomedIn = !zoomedIn }, modifier = Modifier.padding(16.dp)) {
             Text(if (zoomedIn) "Zoom 1x" else "Zoom 4x")
@@ -122,7 +122,7 @@ fun CustomUiSwitchCamera() {
             // BACK is the default. The scanner switches the camera while it runs.
             cameraModule = if (frontCamera) CameraModule.FRONT else CameraModule.BACK,
             onBarcodesDetected = { barcodes ->
-                // Handle the barcodes
+                // Handle detected barcodes
             })
         Button(onClick = { frontCamera = !frontCamera }, modifier = Modifier.padding(16.dp)) {
             Text(if (frontCamera) "Back camera" else "Front camera")
